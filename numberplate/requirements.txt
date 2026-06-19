@@ -1,0 +1,26 @@
+# Automatic Number Plate Recognition (ANPR) System
+# Python Dependencies
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Object Detection
+ultralytics>=8.2.0
+
+# Computer Vision
+opencv-python>=4.9.0
+pillow>=10.0.0
+
+# Numerical Computing
+numpy>=1.26.0
+
+# OCR Engines (RapidOCR is already installed and works best)
+rapidocr-onnxruntime>=1.2.3
+onnxruntime>=1.26.0
+
+# Data handling
+openpyxl>=3.1.5
+
+# Utilities
+pyyaml>=6.0

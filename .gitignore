@@ -1,0 +1,9 @@
+.history/
+.ipynb_checkpoints/
+.venv/
+.venv*/
+venv/
+outputs/
+runs/
+__pycache__/
+*.pyc

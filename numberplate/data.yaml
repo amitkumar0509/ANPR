@@ -1,0 +1,30 @@
+# YOLO Dataset Configuration File
+# This file tells YOLOv8 where to find your training and validation data
+
+# Dataset root directory path (where images/ and labels/ folders are)
+path: /path/to/dataset  # e.g., C:\Users\YourName\dataset or ~/dataset
+
+# Number of classes (usually 1 for number plate detection)
+nc: 1
+
+# Class names
+names:
+  0: plate  # Class 0 is the number plate
+
+# Image and label directories relative to 'path'
+# Format: 
+#   images:
+#     train: path/to/train/images
+#     val: path/to/val/images
+#   labels:
+#     train: path/to/train/labels
+#     val: path/to/val/labels
+
+# Standard structure:
+# dataset/
+#   ├── images/
+#   │   ├── train/        (training images)
+#   │   └── val/          (validation images)
+#   └── labels/
+#       ├── train/        (training labels in YOLO format)
+#       └── val/          (validation labels in YOLO format)

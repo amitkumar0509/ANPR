@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>3970155</id>
+      <size>19</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-05-11 08:33:44.917840+00:00</created>
+      <updated>2026-05-11 09:26:11.238457+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>18</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>3968435</id>
+          <start>0</start>
+          <stop>18</stop>
+          <url>https://app.cvat.ai/api/jobs/3970155/dataset/export/api/jobs/3970155</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>amit66</username>
+        <email>kumaramit01977@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>number_plate</name>
+          <color>#27f0ec</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>A</name>
+          <color>#e400a8</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>B</name>
+          <color>#7ca7df</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>C</name>
+          <color>#906025</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>D</name>
+          <color>#f4baf3</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>E</name>
+          <color>#ce4c65</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>F</name>
+          <color>#73997b</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>G</name>
+          <color>#51acd5</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>H</name>
+          <color>#e0413f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>I</name>
+          <color>#d61b6f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>J</name>
+          <color>#616872</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>K</name>
+          <color>#8021a4</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>L</name>
+          <color>#3f1262</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>M</name>
+          <color>#a29d79</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>N</name>
+          <color>#74b1ce</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>O</name>
+          <color>#02dc8f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>P</name>
+          <color>#d043a2</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Q</name>
+          <color>#e16da8</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>R</name>
+          <color>#74f3bc</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>S</name>
+          <color>#11031f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>T</name>
+          <color>#892877</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>U</name>
+          <color>#dd9d98</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>V</name>
+          <color>#17c099</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>W</name>
+          <color>#55f36d</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>X</name>
+          <color>#c60d67</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Y</name>
+          <color>#74143f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Z</name>
+          <color>#0b3593</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>1</name>
+          <color>#d12345</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2</name>
+          <color>#350dea</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>3</name>
+          <color>#479ffe</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>4</name>
+          <color>#4a649f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>5</name>
+          <color>#478144</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>6</name>
+          <color>#57236b</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>7</name>
+          <color>#1cdda5</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>8</name>
+          <color>#e2bc6e</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>9</name>
+          <color>#f067db</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>10</name>
+          <color>#63bbfa</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>0</name>
+          <color>#7d050a</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-05-11 09:26:34.676670+00:00</dumped>
+  </meta>
+  <image id="0" name="TXAN0220260511114134798720_lp.jpg" width="99" height="51">
+    <box label="A" source="manual" occluded="0" xtl="23.85" ytl="6.20" xbr="35.45" ybr="26.50" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="65.45" ytl="9.40" xbr="76.15" ybr="27.40" z_order="0">
+    </box>
+    <box label="W" source="manual" occluded="0" xtl="77.15" ytl="10.20" xbr="91.25" ybr="30.20" z_order="0">
+    </box>
+    <box label="G" source="manual" occluded="0" xtl="20.85" ytl="27.70" xbr="36.95" ybr="47.00" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="37.45" ytl="28.40" xbr="49.55" ybr="45.90" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="50.35" ytl="28.90" xbr="60.35" ybr="47.90" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="62.25" ytl="28.80" xbr="76.35" ybr="49.20" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="38.15" ytl="8.30" xbr="48.95" ybr="25.80" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="51.65" ytl="8.70" xbr="62.55" ybr="27.00" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="77.25" ytl="31.20" xbr="91.55" ybr="47.50" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="TXAN0220260511114136470263_lp.jpg" width="145" height="34">
+  </image>
+  <image id="2" name="TXAN0220260511114138324030_lp.jpg" width="83" height="47">
+    <box label="A" source="manual" occluded="0" xtl="23.05" ytl="6.40" xbr="32.45" ybr="20.90" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="33.25" ytl="7.80" xbr="43.25" ybr="22.10" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="43.65" ytl="9.40" xbr="52.25" ybr="23.30" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="53.05" ytl="9.40" xbr="61.45" ybr="25.90" z_order="0">
+    </box>
+    <box label="K" source="manual" occluded="0" xtl="62.55" ytl="11.20" xbr="73.65" ybr="25.70" z_order="0">
+    </box>
+    <box label="W" source="manual" occluded="0" xtl="23.15" ytl="22.50" xbr="31.95" ybr="37.60" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="32.55" ytl="23.00" xbr="42.25" ybr="39.70" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="42.20" ytl="23.90" xbr="50.85" ybr="41.40" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="51.35" ytl="25.60" xbr="63.15" ybr="40.30" z_order="0">
+    </box>
+    <box label="8" source="manual" occluded="0" xtl="61.10" ytl="26.80" xbr="74.85" ybr="42.40" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="TXAN0220260511114246361111_lp.jpg" width="178" height="99">
+  </image>
+  <image id="4" name="TXAN0220260511114246373224_lp.jpg" width="178" height="99">
+    <box label="3" source="manual" occluded="0" xtl="137.10" ytl="51.53" xbr="155.25" ybr="88.01" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="86.02" ytl="17.04" xbr="105.87" ybr="51.29" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="62.45" ytl="14.81" xbr="81.31" ybr="47.56" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="40.12" ytl="15.55" xbr="60.71" ybr="47.32" z_order="0">
+    </box>
+    <box label="5" source="manual" occluded="0" xtl="74.36" ytl="48.56" xbr="95.20" ybr="85.28" z_order="0">
+    </box>
+    <box label="D" source="manual" occluded="0" xtl="54.51" ytl="47.81" xbr="73.12" ybr="81.56" z_order="0">
+    </box>
+    <box label="V" source="manual" occluded="0" xtl="31.44" ytl="45.33" xbr="54.01" ybr="79.57" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="107.61" ytl="18.04" xbr="125.48" ybr="52.28" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="118.78" ytl="51.29" xbr="140.36" ybr="86.77" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="95.45" ytl="49.55" xbr="118.53" ybr="84.54" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="TXAN0220260511114335242701_lp.jpg" width="290" height="86">
+  </image>
+  <image id="6" name="TXAN0220260511114335254849_lp.jpg" width="290" height="86">
+  </image>
+  <image id="7" name="TXAN0220260511114340505804_lp.jpg" width="212" height="131">
+  </image>
+  <image id="8" name="TXAN0220260511114436646028_lp.jpg" width="171" height="64">
+    <box label="4" source="manual" occluded="0" xtl="121.35" ytl="22.81" xbr="135.82" ybr="50.35" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="20.97" ytl="12.40" xbr="36.90" ybr="34.28" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="38.53" ytl="13.22" xbr="52.83" ybr="36.41" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="53.70" ytl="14.26" xbr="64.86" ybr="40.59" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="66.25" ytl="14.96" xbr="80.90" ybr="44.25" z_order="0">
+    </box>
+    <box label="D" source="manual" occluded="0" xtl="81.42" ytl="17.05" xbr="93.28" ybr="43.73" z_order="0">
+    </box>
+    <box label="Z" source="manual" occluded="0" xtl="93.50" ytl="19.67" xbr="106.70" ybr="44.40" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="107.75" ytl="21.59" xbr="122.05" ybr="47.22" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="136.52" ytl="25.25" xbr="149.59" ybr="52.27" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="151.34" ytl="26.82" xbr="163.54" ybr="55.41" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="TXAN0220260511114557612113_lp.jpg" width="252" height="77">
+    <box label="A" source="manual" occluded="0" xtl="29.01" ytl="24.19" xbr="46.43" ybr="64.50" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="223.59" ytl="27.04" xbr="242.91" ybr="65.46" z_order="0">
+    </box>
+    <box label="5" source="manual" occluded="0" xtl="199.83" ytl="27.04" xbr="220.93" ybr="69.45" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="179.62" ytl="28.15" xbr="199.39" ybr="71.01" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="158.30" ytl="27.93" xbr="177.40" ybr="66.12" z_order="0">
+    </box>
+    <box label="H" source="manual" occluded="0" xtl="136.50" ytl="27.84" xbr="157.07" ybr="68.81" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="113.94" ytl="27.17" xbr="135.67" ybr="64.99" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="93.54" ytl="26.68" xbr="113.45" ybr="67.15" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="73.14" ytl="24.02" xbr="91.88" ybr="68.97" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="48.42" ytl="25.68" xbr="67.33" ybr="65.33" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="TXAN0220260511114557619202_lp.jpg" width="252" height="77">
+    <box label="5" source="manual" occluded="0" xtl="201.43" ytl="27.57" xbr="220.43" ybr="68.83" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="220.82" ytl="28.33" xbr="247.11" ybr="67.49" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="24.28" ytl="26.03" xbr="48.08" ybr="60.58" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="49.23" ytl="26.99" xbr="69.96" ybr="64.61" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="72.46" ytl="26.22" xbr="90.50" ybr="65.95" z_order="0">
+    </box>
+    <box label="9" source="manual" occluded="0" xtl="92.23" ytl="27.18" xbr="114.11" ybr="64.80" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="114.68" ytl="26.22" xbr="135.99" ybr="69.41" z_order="0">
+    </box>
+    <box label="H" source="manual" occluded="0" xtl="136.37" ytl="27.18" xbr="157.67" ybr="67.30" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="158.25" ytl="29.49" xbr="179.17" ybr="67.10" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="179.36" ytl="26.41" xbr="200.67" ybr="67.30" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="TXAN0220260511114609097896_lp.jpg" width="260" height="78">
+    <box label="3" source="manual" occluded="0" xtl="84.26" ytl="18.32" xbr="111.78" ybr="58.51" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="30.79" ytl="14.36" xbr="53.37" ybr="53.96" z_order="0">
+    </box>
+    <box label="G" source="manual" occluded="0" xtl="54.75" ytl="14.75" xbr="78.32" ybr="57.52" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="111.78" ytl="19.70" xbr="133.56" ybr="58.32" z_order="0">
+    </box>
+    <box label="B" source="manual" occluded="0" xtl="134.36" ytl="20.69" xbr="154.95" ybr="60.47" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="157.33" ytl="25.05" xbr="181.68" ybr="58.51" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="184.85" ytl="24.26" xbr="204.26" ybr="63.27" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="205.25" ytl="25.25" xbr="227.42" ybr="65.25" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="229.80" ytl="25.05" xbr="251.39" ybr="65.44" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="TXAN0220260511114646265549_lp.jpg" width="177" height="111">
+    <box label="2" source="manual" occluded="0" xtl="96.49" ytl="18.33" xbr="122.36" ybr="55.51" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="38.12" ytl="17.43" xbr="58.24" ybr="55.15" z_order="0">
+    </box>
+    <box label="7" source="manual" occluded="0" xtl="139.60" ytl="57.12" xbr="158.46" ybr="98.43" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="116.97" ytl="57.30" xbr="137.81" ybr="95.74" z_order="0">
+    </box>
+    <box label="8" source="manual" occluded="0" xtl="94.34" ytl="57.84" xbr="115.71" ybr="95.92" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="70.09" ytl="56.41" xbr="92.90" ybr="94.84" z_order="0">
+    </box>
+    <box label="B" source="manual" occluded="0" xtl="50.69" ytl="58.56" xbr="68.12" ybr="92.33" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="60.39" ytl="17.07" xbr="81.59" ybr="55.33" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="29.86" ytl="58.38" xbr="48.00" ybr="94.12" z_order="0">
+    </box>
+    <box label="1" source="manual" occluded="0" xtl="125.41" ytl="15.27" xbr="144.63" ybr="59.28" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="TXAN0220260511114839281829_lp.jpg" width="189" height="111">
+    <box label="P" source="manual" occluded="0" xtl="74.11" ytl="21.92" xbr="98.54" ybr="57.66" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="52.38" ytl="21.40" xbr="74.29" ybr="55.33" z_order="0">
+    </box>
+    <box label="7" source="manual" occluded="0" xtl="147.40" ytl="57.30" xbr="171.28" ybr="95.02" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="123.87" ytl="61.97" xbr="146.68" ybr="93.94" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="103.75" ytl="58.38" xbr="125.30" ybr="97.54" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="82.38" ytl="58.38" xbr="102.31" ybr="99.33" z_order="0">
+    </box>
+    <box label="X" source="manual" occluded="0" xtl="60.64" ytl="56.94" xbr="79.32" ybr="94.48" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="35.32" ytl="54.97" xbr="57.77" ybr="97.18" z_order="0">
+    </box>
+    <box label="5" source="manual" occluded="0" xtl="120.99" ytl="20.66" xbr="141.83" ybr="63.23" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="99.08" ytl="22.10" xbr="120.63" ybr="57.48" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="TXAN0220260511114839293102_lp.jpg" width="189" height="111">
+    <box label="7" source="manual" occluded="0" xtl="148.19" ytl="57.63" xbr="168.84" ybr="97.06" z_order="0">
+    </box>
+    <box label="A" source="manual" occluded="0" xtl="47.17" ytl="17.43" xbr="75.91" ybr="56.41" z_order="0">
+    </box>
+    <box label="0" source="manual" occluded="0" xtl="100.16" ytl="17.79" xbr="119.74" ybr="60.36" z_order="0">
+    </box>
+    <box label="5" source="manual" occluded="0" xtl="121.16" ytl="18.51" xbr="148.83" ybr="55.87" z_order="0">
+    </box>
+    <box label="T" source="manual" occluded="0" xtl="34.78" ytl="56.76" xbr="59.75" ybr="93.76" z_order="0">
+    </box>
+    <box label="X" source="manual" occluded="0" xtl="61.00" ytl="58.20" xbr="79.14" ybr="93.58" z_order="0">
+    </box>
+    <box label="2" source="manual" occluded="0" xtl="79.50" ytl="58.92" xbr="104.47" ybr="94.30" z_order="0">
+    </box>
+    <box label="3" source="manual" occluded="0" xtl="105.01" ytl="60.18" xbr="124.23" ybr="92.51" z_order="0">
+    </box>
+    <box label="6" source="manual" occluded="0" xtl="125.84" ytl="59.02" xbr="147.26" ybr="96.44" z_order="0">
+    </box>
+    <box label="P" source="manual" occluded="0" xtl="75.91" ytl="18.69" xbr="95.85" ybr="58.20" z_order="0">
+    </box>
+  </image>
+</annotations>

@@ -1,0 +1,15 @@
+data/obj_train_data/TXAN0220260511114134798720_lp.jpg
+data/obj_train_data/TXAN0220260511114136470263_lp.jpg
+data/obj_train_data/TXAN0220260511114138324030_lp.jpg
+data/obj_train_data/TXAN0220260511114246361111_lp.jpg
+data/obj_train_data/TXAN0220260511114246373224_lp.jpg
+data/obj_train_data/TXAN0220260511114335242701_lp.jpg
+data/obj_train_data/TXAN0220260511114335254849_lp.jpg
+data/obj_train_data/TXAN0220260511114340505804_lp.jpg
+data/obj_train_data/TXAN0220260511114436646028_lp.jpg
+data/obj_train_data/TXAN0220260511114557612113_lp.jpg
+data/obj_train_data/TXAN0220260511114557619202_lp.jpg
+data/obj_train_data/TXAN0220260511114609097896_lp.jpg
+data/obj_train_data/TXAN0220260511114646265549_lp.jpg
+data/obj_train_data/TXAN0220260511114839281829_lp.jpg
+data/obj_train_data/TXAN0220260511114839293102_lp.jpg
